@@ -36,7 +36,6 @@ export const translations = {
       workTitle: "Experiencia Profesional",
       eduTitle: "Educación",
       achievements: "Logros principales:",
-      cta: "Descargar CV",
       job0: {
         title: "Técnico en redes y soporte informático",
         period: "Junio 2023 – Mayo 2024",
@@ -124,7 +123,6 @@ export const translations = {
       workTitle: "Professional Experience",
       eduTitle: "Education",
       achievements: "Key achievements:",
-      cta: "Download CV",
       job0: {
         title: "Network and IT support technician",
         period: "June 2023 – May 2024",
