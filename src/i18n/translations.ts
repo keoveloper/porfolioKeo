@@ -5,40 +5,30 @@ export const translations = {
     nav: {
       home: "Inicio",
       about: "Sobre mí",
-      skills: "Skills",
+      skills: "Tecnologías",
       experience: "Experiencia",
       projects: "Proyectos",
-      contact: "Contacto",
+      contact: "Contacto"
     },
     hero: {
       greeting: "Hola, soy",
-      iam: "Soy",
-      description:
-        "Transformo ideas en soluciones web innovadoras y funcionales, manteniendo la seguridad.",
+      description: "Creo sitios y aplicaciones para negocios y automatizo tareas repetitivas con Python.",
       ctaProjects: "Ver mis proyectos",
-      ctaContact: "Contáctame",
+      ctaContact: "Disponible para trabajar",
+      role: "Desarrollador web full stack en Querétaro"
     },
     about: {
       title: "Sobre Mí",
-      subtitle:
-        "Conoce más sobre mi pasión por el desarrollo y mi trayectoria profesional",
-      p1a: "¡Hola! Soy un desarrollador Full Stack apasionado por crear soluciones digitales innovadoras. Con más de",
-      p1b: "de experiencia en el desarrollo web, me especializo en transformar ideas complejas en aplicaciones funcionales y atractivas.",
-      p2: "Mi enfoque se centra en escribir código limpio, escalable y mantenible, siempre buscando las mejores prácticas y tecnologías más actuales del mercado. Disfruto especialmente trabajando en equipos colaborativos donde puedo aportar mi creatividad y conocimientos técnicos.",
-      p3: "Cuando no estoy programando, me gusta mantenerme actualizado con las últimas tendencias tecnológicas, asi como de las noticias de lo que sucede en este ambito.",
-      statsProjects: "Proyectos",
-      statsExp: "Años Exp.",
-      statsCisco: "Cisco Certif.",
-      statsSupport: "Soporte",
       cta: "Trabajemos juntos",
+      intro: "Soy Diego Campos, desarrollador web en Querétaro. En GitHub me encuentras como keoveloper. Me gusta trabajar en los dos lados de una aplicación, desde lo que alguien ve en su pantalla hasta el código que responde cuando toca un botón.",
+      background: "En Primera Estación, un bar flotante en Xidhí, ese botón sirve para compartir un recuerdo. Quien visita el bar puede subir una foto desde su celular y el equipo del lugar decide cuáles aparecen en la galería. Ese es el tipo de proyecto que disfruto construir.",
+      today: "A veces también programo por pura curiosidad. ¿Podría un script jugar Flood-it con solo mirar el tablero? Con Python hice que reconociera los colores de una captura, eligiera la siguiente jugada e hiciera clic por su cuenta."
     },
     skills: {
-      title: "Skills & Tecnologías",
-      subtitle:
-        "Las herramientas y tecnologías que domino para crear soluciones excepcionales",
-      certTitle: "Certificaciones",
-      cert3:
-        "Ciberseguridad básica (prácticas con Kali Linux y herramientas open source)",
+      title: "Tecnologías",
+      web: "Sitios web",
+      app: "Aplicaciones web",
+      scripts: "Automatización"
     },
     experience: {
       title: "Experiencia & Educación",
@@ -48,55 +38,38 @@ export const translations = {
       achievements: "Logros principales:",
       cta: "Descargar CV",
       job0: {
-        title: "IT Soporte / Programador",
+        title: "Técnico en redes y soporte informático",
         period: "Junio 2023 – Mayo 2024",
         type: "Tiempo completo",
-        description:
-          "Proporcioné soporte técnico y desarrollé scripts para automatizar tareas administrativas y de monitoreo en la infraestructura de TI, cubriendo tanto hardware como software.",
-        ach0: "Implemente un script de python para saber informacion de los usuarios en AD",
-        ach1: "Implementacion de Scripts en Bash para automatizar tareas de monitoreo",
-        ach2: "Instalacion y configuracion de internet y camaras de seguridad",
-      },
-      job1: {
-        title: "Residencias Profesionales",
-        period: "(Enero – Mayo 2023)",
-        type: "Tiempo completo",
-        ach0: "Configuración e implementación de nodos de red",
-        ach1: "Realización de un procedimiento de IT",
+        ach0: "Escribí un script en Python para consultar datos de usuarios en Active Directory.",
+        ach1: "Automaticé tareas de monitoreo con scripts de Bash."
       },
       edu0: {
-        title: "Ingeniería en Sistemas Computacionales",
-        description:
-          "Especialización en desarrollo de software y ciberseguridad.",
-      },
+        title: "Ingeniería en Sistemas Computacionales"
+      }
     },
     projects: {
       title: "Mis Proyectos",
-      subtitle:
-        "Una selección de proyectos que demuestran mis habilidades y experiencia en desarrollo",
+      subtitle: "Una selección de proyectos que demuestran mis habilidades y experiencia en desarrollo",
       all: "Todos",
       programs: "Programas",
       code: "Código",
       demo: "Ver Demo",
       viewMore: "Ver más proyectos",
-      p0desc:
-        "Este proyecto automatiza el juego de Flood Fill utilizando captura de pantalla, procesamiento de imágenes y clics automáticos.",
-      p1desc:
-        "Aplicación SaaS full-stack para un bar flotante en Xidhí, Querétaro. Permite a los clientes explorar su historia, subir fotos a una galería comunitaria moderada y conocer la ubicación del lugar.",
-      p2desc:
-        "Página web para mostrar y promocionar apartamentos en Xidhí, con galería visual, animaciones fluidas y diseño totalmente responsive.",
-      p3desc:
-        "Landing page para un negocio de pintura, enfocada en conversión, con diseño responsive y optimización de imágenes para carga rápida.",
-      p4desc:
-        "Es mi propio portafolio web hecho con Astro y Tailwind CSS, diseñado para mostrar mis proyectos y habilidades de manera atractiva y profesional.",
+      primera: "Aplicación para un bar flotante en Xidhí, Querétaro. Los visitantes suben sus fotos y el equipo del bar decide cuáles aparecen en la galería pública.",
+      panel: "Ver panel de moderación con datos de ejemplo",
+      replay: "Simulación de las jugadas a partir del tablero original.",
+      moderation: "La API guarda cada foto como pendiente. Un panel de administración permite revisar las imágenes y aprobarlas antes de publicarlas.",
+      painting: "Desarrollé una página para presentar los servicios de un negocio de pintura. Optimicé las imágenes para que los visitantes puedan ver su trabajo desde el celular.",
+      flood: "Automaticé el juego Flood-it con Python. El programa reconoce los colores de un tablero de 12 × 12 a partir de una captura y ejecuta las jugadas con clics automáticos.",
+      hotel: "Construí una galería para que los visitantes puedan explorar los apartamentos en Xidhí desde su teléfono o computadora.",
+      portfolio: "Construí este portafolio con Astro. Incluye contenido en español e inglés y un formulario de contacto que envía mensajes con Resend."
     },
     contact: {
       title: "Contacto",
-      subtitle:
-        "¿Tienes un proyecto en mente? ¡Trabajemos juntos para hacerlo realidad!",
+      subtitle: "¿Tienes un proyecto en mente? ¡Trabajemos juntos para hacerlo realidad!",
       heading: "¡Hablemos!",
-      description:
-        "Estoy disponible para proyectos freelance, colaboraciones y oportunidades de trabajo. No dudes en contactarme si tienes alguna pregunta o simplemente quieres conversar sobre tecnología.",
+      description: "Cuéntame qué necesitas construir o qué tarea quieres automatizar. También puedes escribirme sobre vacantes de desarrollo web.",
       phone: "Teléfono",
       location: "Ubicación",
       social: "Sígueme en:",
@@ -111,51 +84,39 @@ export const translations = {
       submit: "Enviar Mensaje",
       success: "¡Mensaje enviado exitosamente! Te responderé pronto.",
       error: "Hubo un error al enviar el mensaje. Por favor intenta de nuevo.",
-      footerDesc:
-        "Especializado en crear experiencias digitales excepcionales.",
+      footerDesc: "Desarrollo web y automatización con Python.",
       footerLinks: "Enlaces",
-      footerContact: "Contacto",
-    },
+      footerContact: "Contacto"
+    }
   },
-
   en: {
     nav: {
       home: "Home",
       about: "About",
-      skills: "Skills",
+      skills: "Technologies",
       experience: "Experience",
       projects: "Projects",
-      contact: "Contact",
+      contact: "Contact"
     },
     hero: {
       greeting: "Hi, I'm",
-      iam: "I'm",
-      description:
-        "I transform ideas into innovative and functional web solutions, while keeping security in mind.",
+      description: "I build websites and applications for businesses and automate repetitive tasks with Python.",
       ctaProjects: "View my projects",
-      ctaContact: "Contact me",
+      ctaContact: "Available for work",
+      role: "Full-stack web developer in Querétaro"
     },
     about: {
       title: "About Me",
-      subtitle:
-        "Learn more about my passion for development and my professional journey",
-      p1a: "Hi! I'm a Full Stack developer passionate about creating innovative digital solutions. With over",
-      p1b: "of experience in web development, I specialize in transforming complex ideas into functional and attractive applications.",
-      p2: "My focus is on writing clean, scalable and maintainable code, always looking for the best practices and most current technologies on the market. I especially enjoy working in collaborative teams where I can contribute my creativity and technical knowledge.",
-      p3: "When I'm not coding, I like to stay up to date with the latest technology trends, as well as news about what's happening in this field.",
-      statsProjects: "Projects",
-      statsExp: "Years Exp.",
-      statsCisco: "Cisco Certif.",
-      statsSupport: "Support",
       cta: "Let's work together",
+      intro: "I’m Diego Campos, a web developer in Querétaro. On GitHub I go by keoveloper. I like working on both sides of an application, from what someone sees on their screen to the code that runs when they tap a button.",
+      background: "At Primera Estación, a floating bar in Xidhí, that button lets someone share a memory. Visitors can upload a photo from their phone, and the staff choose which ones appear in the gallery. That’s the kind of project I enjoy building.",
+      today: "Sometimes I code just because I’m curious. Could a script play Flood-it just by looking at the board? I used Python to read the colors from a screenshot, choose the next move and click on its own."
     },
     skills: {
-      title: "Skills & Technologies",
-      subtitle:
-        "The tools and technologies I master to create exceptional solutions",
-      certTitle: "Certifications",
-      cert3:
-        "Basic cybersecurity (practice with Kali Linux and open source tools)",
+      title: "Technologies",
+      web: "Websites",
+      app: "Web applications",
+      scripts: "Automation"
     },
     experience: {
       title: "Experience & Education",
@@ -165,55 +126,38 @@ export const translations = {
       achievements: "Key achievements:",
       cta: "Download CV",
       job0: {
-        title: "IT Support / Developer",
+        title: "Network and IT support technician",
         period: "June 2023 – May 2024",
         type: "Full time",
-        description:
-          "I provided technical support and developed scripts to automate administrative and monitoring tasks in the IT infrastructure, covering both hardware and software.",
-        ach0: "Implemented a Python script to retrieve user information from Active Directory",
-        ach1: "Implementation of Bash Scripts to automate monitoring tasks",
-        ach2: "Installation and configuration of internet and security cameras",
-      },
-      job1: {
-        title: "Professional Internship",
-        period: "(January – May 2023)",
-        type: "Full time",
-        ach0: "Configuration and implementation of network nodes",
-        ach1: "Execution of an IT procedure",
+        ach0: "I wrote a Python script to look up user data in Active Directory.",
+        ach1: "I automated monitoring tasks with Bash scripts."
       },
       edu0: {
-        title: "Computer Systems Engineering",
-        description:
-          "Specialization in software development and cybersecurity.",
-      },
+        title: "Computer Systems Engineering"
+      }
     },
     projects: {
       title: "My Projects",
-      subtitle:
-        "A selection of projects that demonstrate my skills and experience in development",
+      subtitle: "A selection of projects that demonstrate my skills and experience in development",
       all: "All",
       programs: "Programs",
       code: "Code",
       demo: "View Demo",
       viewMore: "View more projects",
-      p0desc:
-        "This project automates the Flood Fill game using screenshot capture, image processing and automatic clicks.",
-      p1desc:
-        "Full-stack SaaS application for a floating bar in Xidhí, Querétaro. Lets customers explore its story, upload photos to a moderated community gallery, and find the location.",
-      p2desc:
-        "Website to showcase and promote apartments in Xidhí, featuring a visual gallery, smooth animations, and fully responsive design.",
-      p3desc:
-        "Landing page for a painting business, focused on conversion, with responsive design and optimized images for fast loading.",
-      p4desc:
-        "This is my own web portfolio made with Astro and Tailwind CSS, designed to showcase my projects and skills in an attractive and professional way.",
+      primera: "An application for a floating bar in Xidhí, Querétaro. Visitors upload photos and the bar staff choose which ones appear in the public gallery.",
+      panel: "View moderation panel with sample data",
+      replay: "Move-by-move simulation from the original board.",
+      moderation: "The API marks each new photo as pending. An admin panel lets staff review and approve images before publication.",
+      painting: "I built a page to present a painting business’s services and optimized the images so visitors can browse its work on a phone.",
+      flood: "I automated Flood-it with Python. The program reads the colors of a 12 × 12 board from a screenshot and plays the moves with automated clicks.",
+      hotel: "I built a gallery so visitors can explore the apartments in Xidhí on their phone or computer.",
+      portfolio: "I built this portfolio with Astro. It includes Spanish and English content and a contact form that sends messages with Resend."
     },
     contact: {
       title: "Contact",
-      subtitle:
-        "Have a project in mind? Let's work together to make it happen!",
+      subtitle: "Have a project in mind? Let's work together to make it happen!",
       heading: "Let's talk!",
-      description:
-        "I'm available for freelance projects, collaborations and job opportunities. Don't hesitate to contact me if you have any questions or simply want to talk about technology.",
+      description: "Tell me what you need to build or which task you want to automate. You can also reach out about web development roles.",
       phone: "Phone",
       location: "Location",
       social: "Follow me on:",
@@ -228,9 +172,9 @@ export const translations = {
       submit: "Send Message",
       success: "Message sent successfully! I'll get back to you soon.",
       error: "There was an error sending the message. Please try again.",
-      footerDesc: "Specialized in creating exceptional digital experiences.",
+      footerDesc: "Web development and Python automation.",
       footerLinks: "Links",
-      footerContact: "Contact",
-    },
-  },
+      footerContact: "Contact"
+    }
+  }
 } as const;

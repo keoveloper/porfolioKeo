@@ -1,185 +1,22 @@
 ---
-
-import reactIcon from '../assets/react.svg';
-import nvimIcon from '../assets/nvim.svg'
-import linuxIcon from '../assets/linux.svg';
-import mysqlIcon from '../assets/mySQL.svg';
-import gitIcon from '../assets/git.svg';
-import githubIcon from '../assets/github.svg';
-import dockerIcon from '../assets/docker.svg';
-import typescriptIcon from '../assets/typescript.svg';
-import tailwindIcon from '../assets/tailwind.svg';
-import nodejsIcon from '../assets/nodeJs.svg';
-import pythonIcon from '../assets/python.svg';
-import expressIcon from '../assets/express.svg';
-import mongodbIcon from '../assets/mongodb.svg';
-import javascriptIcon from '../assets/javascript.svg';
-import htmlIcon from '../assets/HTML5.svg';
-
-
-const skillCategories = [
-  {
-    title: "Frontend",
-    skills: [
-      { name: "React", level: 70, icon: reactIcon.src },
-      { name: "TypeScript", level: 65, icon: typescriptIcon.src },
-      { name: "Javascript", level: 80, icon: javascriptIcon.src},
-      { name: "Tailwind CSS", level: 70, icon: tailwindIcon.src },
-      { name: "HTML/CSS", level: 90, icon: htmlIcon.src },
-    ]
-  },
-  {
-    title: "Backend",
-    skills: [
-      { name: "Node.js", level: 70, icon: nodejsIcon.src },
-      { name: "Python", level: 75, icon: pythonIcon.src },
-      { name: "Express", level: 65, icon: expressIcon.src },
-      { name: "MongoDB", level: 70, icon: mongodbIcon.src },
-      { name: "MySQL", level: 78, icon: mysqlIcon.src }
-    ]
-  },
-  {
-    title: "Tools & Others",
-    skills: [
-    { name: "Git", level: 80, icon: gitIcon.src },
-      { name: "Docker", level: 60, icon: dockerIcon.src },
-      { name: "GitHub", level: 85, icon: githubIcon.src },
-      { name: "Nvim", level: 100, icon: nvimIcon.src },
-      { name: "Linux", level: 80, icon: linuxIcon.src }
-    ]
-  }
-];
+import { translations } from '../i18n/translations';
+const groups = [
+  { key: 'web', tools: 'Astro · React · TypeScript · Tailwind CSS', example: 'Galaxy Painting · Hotel Galaxy' },
+  { key: 'app', tools: 'React · Express · Supabase · Cloudinary', example: 'Primera Estación' },
+  { key: 'scripts', tools: 'Python · OpenCV · Bash', example: 'Automatic-Flood-it · HIDALQRO' },
+] as const;
 ---
-
-<section id="skills" class="py-20 bg-gray-50/80 dark:bg-gray-900/50 transition-colors duration-300">
+<section id="skills" class="py-16">
   <div class="max-w-7xl mx-auto px-6">
-    <div class="text-center mb-16">
-      <h2 class="text-4xl md:text-5xl font-bold mb-6">
-        <span class="bg-gradient-to-r from-purple-400 to-blue-500 bg-clip-text text-transparent">
-          <span data-i18n="skills.title">Skills & Tecnologías</span>
-        </span>
-      </h2>
-      <p class="text-xl text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
-        <span data-i18n="skills.subtitle">Las herramientas y tecnologías que domino para crear soluciones excepcionales</span>
-      </p>
-    </div>
-
-    <div class="grid lg:grid-cols-3 gap-8">
-      {skillCategories.map((category, categoryIndex) => (
-        <div class="fade-in bg-white/80 dark:bg-gray-800/30 backdrop-blur-sm rounded-2xl p-8 border border-gray-200/80 dark:border-gray-700/50 hover:border-purple-500/30 transition-all duration-300">
-          <div class="text-center mb-8">
-            <h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-2">{category.title}</h3>
-            <div class="w-16 h-1 bg-gradient-to-r from-purple-400 to-blue-500 rounded-full mx-auto"></div>
-          </div>
-          
-          <div class="space-y-6">
-            {category.skills.map((skill, skillIndex) => (
-              <div class="skill-item group">
-                <div class="flex items-center justify-between mb-3">
-                  <div class="flex items-center gap-3">
-                    <!-- <span class="text-2xl">{skill.icon}</span> -->
-                      <img src={skill.icon} alt={skill.name} class="w-6 h-6"/>
-                      <span class="font-semibold text-gray-800 dark:text-gray-200 group-hover:text-purple-400 transition-colors">
-                        {skill.name}
-                      </span>
-                    </div>
-                    <span class="text-sm font-mono text-purple-400">{skill.level}%</span>
-                  </div>
-                  
-                  <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2 overflow-hidden">
-                    <div 
-                      class="skill-bar h-full bg-gradient-to-r from-purple-400 to-blue-500 rounded-full transition-all duration-1000 ease-out"
-                      style={`width: 0%; --final-width: ${skill.level}%;`}
-                    data-level={skill.level}
-                  ></div>
-                </div>
-              </div>
-            ))}
-          </div>
+    <h2 class="text-center text-4xl font-bold mb-10" data-i18n="skills.title">Tecnologías</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      {groups.map(group => (
+        <div class="rounded-xl border border-gray-200 dark:border-gray-700 p-6">
+          <h3 class="text-xl font-semibold" data-i18n={`skills.${group.key}`}>{translations.es.skills[group.key]}</h3>
+          <p class="my-3">{group.tools}</p>
+          <p class="text-sm text-gray-600 dark:text-gray-400">{group.example}</p>
         </div>
       ))}
     </div>
-
-    <!-- Certificaciones o logros adicionales -->
-    <div class="mt-16 text-center">
-      <h3 class="text-2xl font-bold mb-8">
-        <span class="bg-gradient-to-r from-purple-400 to-blue-500 bg-clip-text text-transparent">
-          <span data-i18n="skills.certTitle">Certificaciones</span>
-        </span>
-      </h3>
-      <div class="flex flex-wrap justify-center gap-6">
-        <div class="flex items-center gap-3 px-6 py-3 bg-white/80 dark:bg-gray-800/50 rounded-full border border-gray-200/80 dark:border-gray-700/50 hover:border-emerald-500/30 transition-colors">
-          <div class="w-3 h-3 bg-emerald-400 rounded-full flex-shrink-0"></div>
-          <span class="text-gray-700 dark:text-gray-300">Cisco CCNA (Networking, Switching, Routing, Security) | Cybersecurity Essentials</span>
-        </div>
-        <div class="flex items-center gap-3 px-6 py-3 bg-white/80 dark:bg-gray-800/50 rounded-full border border-gray-200/80 dark:border-gray-700/50 hover:border-blue-500/30 transition-colors">
-          <div class="w-3 h-3 bg-blue-400 rounded-full flex-shrink-0"></div>
-          <span class="text-gray-700 dark:text-gray-300">FreeCodeCamp – React (In Progress)</span>
-        </div>
-        <div class="flex items-center gap-3 px-6 py-3 bg-white/80 dark:bg-gray-800/50 rounded-full border border-gray-200/80 dark:border-gray-700/50 hover:border-purple-500/30 transition-colors">
-          <div class="w-3 h-3 bg-purple-400 rounded-full flex-shrink-0"></div>
-          <span class="text-gray-700 dark:text-gray-300" data-i18n="skills.cert3">Ciberseguridad básica (prácticas con Kali Linux y herramientas open source)</span>
-        </div>
-        <div class="flex items-center gap-3 px-6 py-3 bg-white/80 dark:bg-gray-800/50 rounded-full border border-gray-200/80 dark:border-gray-700/50 hover:border-purple-500/30 transition-colors">
-          <div class="w-3 h-3 bg-purple-400 rounded-full flex-shrink-0"></div>
-          <span class="text-gray-700 dark:text-gray-300">Basic knowledge of Caido & Nmap</span>
-        </div>
-
-      </div>
-    </div>
   </div>
 </section>
-
-<script>
-  // Animación de las barras de progreso
-  const observerOptions = {
-    threshold: 0.3,
-    rootMargin: '0px 0px -100px 0px'
-  };
-
-  const skillBarsObserver = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        const skillBars = entry.target.querySelectorAll('.skill-bar');
-        skillBars.forEach((bar, index) => {
-          setTimeout(() => {
-            const level = bar.getAttribute('data-level');
-            bar.style.width = level + '%';
-          }, index * 200); // Delay escalonado para cada barra
-        });
-      }
-    });
-  }, observerOptions);
-
-  // Observar cada categoría de skills
-  document.querySelectorAll('#skills .fade-in').forEach(category => {
-    skillBarsObserver.observe(category);
-  });
-
-  // Efecto de hover en skill items
-  document.querySelectorAll('.skill-item').forEach(item => {
-    item.addEventListener('mouseenter', () => {
-      const bar = item.querySelector('.skill-bar');
-      bar.style.boxShadow = '0 0 20px rgba(16, 185, 129, 0.5)';
-    });
-    
-    item.addEventListener('mouseleave', () => {
-      const bar = item.querySelector('.skill-bar');
-      bar.style.boxShadow = 'none';
-    });
-  });
-</script>
-
-<style>
-  
-  @reference 'tailwindcss';
-
-  .skill-bar {
-    transition: width 1s ease-out, box-shadow 0.3s ease;
-    box-shadow: 0 0 10px rgba(16, 185, 129, 0.3);
-  }
-  
-  .skill-item:hover .skill-bar {
-    box-shadow: 0 0 20px rgba(16, 185, 129, 0.6);
-  }
-</style>

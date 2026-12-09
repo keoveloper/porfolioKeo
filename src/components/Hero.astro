@@ -30,23 +30,9 @@
         </span>
       </h1>
       
-      <!-- Typing animation -->
-      <div class="mb-8">
-        <span class="text-2xl md:text-4xl font-semibold text-gray-700 dark:text-gray-300">
-          <span data-i18n="hero.iam">Soy</span>
-          <span
-            id="typed-text" 
-            class="bg-gradient-to-r from-purple-400 to-blue-500 bg-clip-text text-transparent"
-          ></span>
-          <span id="cursor" class="text-purple-400 animate-pulse">|</span>
-        </span>
-      </div>
-      
-      <!-- Descripción -->
-      <p class="text-xl text-gray-600 dark:text-gray-400 max-w-3xl mx-auto mb-12 leading-relaxed" data-i18n="hero.description">
-        Transformo ideas en soluciones web innovadoras y funcionales, manteniendo la seguridad.
-      </p>
-      
+      <p class="mb-6 text-2xl md:text-4xl font-semibold text-purple-500"><span data-i18n="hero.role">Desarrollador web full stack en Querétaro</span></p>
+      <p class="text-xl text-gray-600 dark:text-gray-400 max-w-3xl mx-auto mb-12"><span data-i18n="hero.description">Creo sitios y aplicaciones para negocios y automatizo tareas repetitivas con Python.</span></p>
+
       <!-- CTA Buttons -->
       <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
         <a 
@@ -61,9 +47,10 @@
         
         <a 
           href="#contact" 
-          class="group px-8 py-4 border border-purple-500/30 rounded-lg font-semibold transition-all duration-300 hover:border-purple-400 hover:bg-purple-500/10"
+          class="availability-button inline-flex items-center gap-3 px-8 py-4 border border-purple-500/30 rounded-lg font-semibold transition-all duration-300 hover:border-purple-400 hover:bg-purple-500/10"
         >
-          <span data-i18n="hero.ctaContact">Contáctame</span>
+          <span aria-hidden="true" class="size-2.5 shrink-0 rounded-full bg-emerald-500"></span>
+          <span data-i18n="hero.ctaContact">Disponible para trabajar</span>
         </a>
       </div>
       
@@ -103,6 +90,20 @@
 <style>
 
   @reference 'tailwindcss';
+
+  @media (prefers-reduced-motion: no-preference) {
+    .availability-button {
+      animation: availability-shake 5s ease-in-out 1s infinite;
+    }
+  }
+
+  @keyframes availability-shake {
+    0%, 10%, 100% { transform: translate(0, 0); }
+    2% { transform: translate(-4px, -2px); }
+    4% { transform: translate(4px, 3px); }
+    6% { transform: translate(-3px, 1px); }
+    8% { transform: translate(2px, -2px); }
+  }
 
   .floating-particle {
     position: absolute;
@@ -195,49 +196,3 @@
     }
   }
 </style>
-
-<script>
-  // Typing animation
-  const textsByLang: Record<string, string[]> = {
-    es: ['Frontend Developer', 'Backend Developer', 'UI Designer', 'Problem Solver', 'Cybersecurity Enthusiast', 'Networking Knowledge'],
-    en: ['Frontend Developer', 'Backend Developer', 'UI Designer', 'Problem Solver', 'Cybersecurity Enthusiast', 'Networking Knowledge'],
-  };
-  let texts = textsByLang[document.documentElement.getAttribute('data-lang') || 'es'];
-  
-  let textIndex = 0;
-  let charIndex = 0;
-  let isDeleting = false;
-  const typedElement = document.getElementById('typed-text');
-  const cursorElement = document.getElementById('cursor');
-  
-  function type() {
-    if (!typedElement) return;
-    
-    const currentText = texts[textIndex];
-    
-    if (isDeleting) {
-      typedElement.textContent = currentText.substring(0, charIndex - 1);
-      charIndex--;
-    } else {
-      typedElement.textContent = currentText.substring(0, charIndex + 1);
-      charIndex++;
-    }
-    
-    let typeSpeed = isDeleting ? 50 : 100;
-    
-    if (!isDeleting && charIndex === currentText.length) {
-      typeSpeed = 2000; // Pausa al final
-      isDeleting = true;
-    } else if (isDeleting && charIndex === 0) {
-      isDeleting = false;
-      textIndex = (textIndex + 1) % texts.length;
-      typeSpeed = 500; // Pausa antes del siguiente texto
-    }
-    
-    setTimeout(type, typeSpeed);
-  }
-  
-  // Iniciar typing animation
-  setTimeout(type, 1000);
-
-</script>

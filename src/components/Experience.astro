@@ -1,62 +1,18 @@
 ---
-const experiences = [
-  {
-    title: "IT Soporte / Programador",
-    company: "HIDALQRO",
-    period: "Junio 2023 – Mayo 2024",
-    location: "San Juan del Río",
-    type: "Tiempo completo",
-    description: "Proporcioné soporte técnico y desarrollé scripts para automatizar tareas administrativas y de monitoreo en la infraestructura de TI, cubriendo tanto hardware como software.",
-    achievements: [
-      "Implemente un script de python para saber informacion de los usuarios en AD",
-      "Implementacion de Scripts en Bash para automatizar tareas de monitoreo",
-      "Instalacion y configuracion de internet y camaras de seguridad"
-      
-    ],
-    technologies: ["Python", "Bash"]
-  },
-  {
-    title: "Residencias Profesionales",
-    company: "Realmark Company",
-    period: "(Enero – Mayo 2023)",
-    location: "México, MX",
-    type: "Tiempo completo",
-    achievements: [
-      "Configuración e implementación de nodos de red",
-      "Realización de un procedimiento de IT",
-    ],
-    technologies: ["Linux", "Cisco"]
-  },
-  // {
-  //   title: "Junior Web Developer",
-  //   company: "StartUp Innovate",
-  //   period: "2021 - 2022",
-  //   location: "Querétaro, MX",
-  //   type: "Full-time",
-  //   description: "Comencé mi carrera desarrollando funcionalidades frontend y aprendiendo las bases del desarrollo backend en un ambiente ágil y colaborativo.",
-  //   achievements: [
-  //     "Contribuí en el desarrollo de MVP que consiguió funding",
-  //     "Implementé sistema de autenticación y autorización",
-  //     "Participé en el diseño de arquitectura de base de datos"
-  //   ],
-  //   technologies: ["HTML", "CSS", "JavaScript", "PHP", "MySQL"]
-  // }
-];
-
-const education = [
-  {
-    title: "Ingeniería en Sistemas Computacionales",
-    institution: "Instituto Tecnológico de San Juan del Rio",
-    period: "2018 - 2024",
-    description: "Especialización en desarrollo de software y ciberseguridad."
-  },
-  // {
-  //   title: "Bootcamp Full Stack Web Development",
-  //   institution: "Platzi",
-  //   period: "2021",
-  //   description: "Programa intensivo de 6 meses en tecnologías web modernas."
-  // }
-];
+import { translations } from '../i18n/translations';
+const { job0, edu0 } = translations.es.experience;
+const experiences = [{
+  ...job0,
+  company: 'HIDALQRO',
+  location: 'San Juan del Río',
+  achievements: [job0.ach0, job0.ach1],
+  technologies: ['Python', 'Bash'],
+}];
+const education = [{
+  ...edu0,
+  institution: 'Instituto Tecnológico de San Juan del Río',
+  period: '2018 – 2024',
+}];
 ---
 
 <section id="experience" class="py-20 relative">
@@ -106,9 +62,6 @@ const education = [
                     </div>
                   </div>
 
-                  {exp.description && (
-                    <p class="text-gray-700 dark:text-gray-300 mb-4" data-i18n={`experience.job${index}.description`}>{exp.description}</p>
-                  )}
 
                   <div class="mb-4">
                     <h5 class="text-sm font-semibold text-gray-800 dark:text-gray-200 mb-2" data-i18n="experience.achievements">Logros principales:</h5>
@@ -157,29 +110,9 @@ const education = [
               <span class="text-sm text-gray-600 dark:text-gray-400">{edu.period}</span>
             </div>
             <p class="text-blue-400 font-semibold mb-3">{edu.institution}</p>
-            <p class="text-gray-700 dark:text-gray-300 text-sm" data-i18n={`experience.edu${index}.description`}>{edu.description}</p>
           </div>
         ))}
          </div> 
-
-         <!-- Certificaciones adicionales --> 
-         <!-- <div class="mt-8"> --> 
-         <!--   <h4 class="text-lg font-bold text-gray-900 dark:text-white mb-4">Certificaciones Recientes</h4> --> 
-         <!--   <div class="space-y-3"> --> 
-         <!--     <div class="flex items-center gap-3 p-3 bg-gray-800/20 rounded-lg border border-gray-700/30"> --> 
-        <!--       <div class="w-2 h-2 bg-purple-400 rounded-full"></div> -->
-        <!--       <span class="text-gray-700 dark:text-gray-300 text-sm">AWS Solutions Architect (2023)</span> -->
-        <!--     </div> -->
-        <!--     <div class="flex items-center gap-3 p-3 bg-gray-800/20 rounded-lg border border-gray-700/30"> -->
-        <!--       <div class="w-2 h-2 bg-blue-400 rounded-full"></div> -->
-        <!--       <span class="text-gray-700 dark:text-gray-300 text-sm">Meta React Developer (2023)</span> -->
-        <!--     </div> -->
-        <!--     <div class="flex items-center gap-3 p-3 bg-gray-800/20 rounded-lg border border-gray-700/30"> -->
-        <!--       <div class="w-2 h-2 bg-purple-400 rounded-full"></div> -->
-        <!--       <span class="text-gray-700 dark:text-gray-300 text-sm">Google UX Design (2022)</span> -->
-        <!--     </div> -->
-        <!--   </div> -->
-        <!-- </div> -->
 
         <!-- Download CV -->
         <div class="mt-8">
